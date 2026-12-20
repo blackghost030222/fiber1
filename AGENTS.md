@@ -15,7 +15,6 @@
 - Keep all protocol behavior RFC-compliant (e.g., HTTP/1.1 requirements) and document any intentional deviations.
 - Protect hot paths from regressions: profile changes.
 - Apply secure-by-default choices (validation, timeouts, sanitization) and ensure new code hardens attack surfaces.
-
 ### Linter pitfalls (run `make lint` before every push)
 
 The linter is the most common reason CI fails for generated changes. Always run
